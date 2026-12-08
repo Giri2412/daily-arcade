@@ -1,0 +1,1 @@
+export const kind="infinite-descent",title="INFINITE DESCENT",tagline="Every day, we go deeper.",accent="#70baff";

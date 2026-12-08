@@ -1,0 +1,6 @@
+# Six daily game MVPs
+Each folder is an independent source project. Node 22 recommended. Run `npm test` for offline engine tests. Run `npm install` and `npm run build` with internet access. Use the current official Devvit Web quickstart to create/register an app and reconcile the included devvit.json and server bootstrap with its generated template, then upload/playtest in a test subreddit. The Devvit SDK integration is unverified; these are source prototypes, not deployed apps. App names may need to change.
+
+The games use deterministic UTC daily content and server scoring. ECHO shows live majority predictions, not final daily results. GLITCH uses abstract symbols rather than cinematic scenes. FRACTURE and CHROMASHIFT use grid puzzles. ZERO SIGNAL uses a circular substitution cipher. INFINITE DESCENT uses a reachable platform path. No external art or audio. No streaks, scheduled posts, leaderboard, or comment integration yet. Community writes are not transactional; production needs atomic aggregation and retry reconciliation. Verify SDK APIs, permissions, mobile viewport, post creation and public demo before submission.
+
+Local preview: enter any game folder and run `node preview.mjs`, then open http://127.0.0.1:4173. No installation needed. Local preview uses in-memory single-player data, not Reddit accounts. Restart to reset.

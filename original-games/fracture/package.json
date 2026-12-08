@@ -1,0 +1,18 @@
+{
+  "name": "daily-fracture",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build --outDir dist/client && esbuild src/server/index.js --bundle --platform=node --format=cjs --packages=external --outfile=dist/server/index.cjs",
+    "test": "node --test test.mjs",
+    "preview:local": "node preview.mjs"
+  },
+  "dependencies": {
+    "@devvit/web": "latest",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "esbuild": "^0.25.0"
+  }
+}

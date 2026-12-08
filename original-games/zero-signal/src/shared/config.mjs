@@ -1,0 +1,1 @@
+export const kind="zero-signal",title="ZERO SIGNAL",tagline="Decode the unknown.",accent="#ffad65";

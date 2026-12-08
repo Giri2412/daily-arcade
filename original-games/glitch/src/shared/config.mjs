@@ -1,0 +1,1 @@
+export const kind="glitch",title="THE GLITCH",tagline="Reality is not what it seems.",accent="#45e6c2";

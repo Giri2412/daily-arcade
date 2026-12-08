@@ -1,0 +1,1 @@
+export const kind="echo",title="ECHO",tagline="Predict the community.",accent="#ffcf70";

@@ -1,0 +1,1 @@
+export const kind="fracture",title="FRACTURE",tagline="One world. Two realities.",accent="#a995ff";

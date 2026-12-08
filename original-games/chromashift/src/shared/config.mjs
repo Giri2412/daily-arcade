@@ -1,0 +1,1 @@
+export const kind="chromashift",title="CHROMASHIFT",tagline="Control the spectrum.",accent="#f28cde";
