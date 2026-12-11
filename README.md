@@ -1,6 +1,6 @@
 # MindStreak — Your Daily Brain Arena
 
-Six daily brain challenges built for Reddit's Game of the Day Hackathon.
+Six original daily brain challenges built for Reddit's Game of the Day Hackathon.
 
 [Play the web edition](https://giri2412.github.io/daily-arcade/)
 
@@ -12,6 +12,7 @@ Six daily brain challenges built for Reddit's Game of the Day Hackathon.
 | CHROMASHIFT | Match a color mosaic |
 | ZERO SIGNAL | Decode a shifted message |
 | INFINITE DESCENT | Navigate a seven-layer path |
+| NEXUS (web edition) | Solve a unique 4×4 daily Latin-square puzzle |
 
 ## Architecture
 Daily puzzles use UTC dates and deterministic generation. The web edition uses Supabase anonymous authentication, an authenticated Edge Function that calculates scores from moves, and shared rankings. The Reddit edition uses Devvit Web and Redis with Reddit user identity. The two editions maintain separate results.
@@ -31,3 +32,6 @@ Authenticate with the Devvit CLI, then use `npx devvit playtest r/YOUR_TEST_SUBR
 All six web games have been gameplay-tested by the project owner. Live authenticated score persistence, voting and Reddit installation still require verification. The web edition can retain local results when online synchronization fails. Server validation rejects invalid moves and direct client score writes, but does not prevent automated solving or multiple accounts.
 
 GitHub Pages publishes the public directory through GitHub Actions. Set Pages source to GitHub Actions.
+
+## Nexus expansion
+Nexus is a seventh, web-only daily challenge. Its unique puzzles, hint penalties, daily completion and personal best are stored locally. Practice does not alter daily results. Nexus is not yet part of the Reddit edition or shared Supabase leaderboard.
